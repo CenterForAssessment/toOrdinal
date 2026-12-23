@@ -17,7 +17,7 @@ French, German, Spanish, and Swedish. For example,
 
 * English: toOrdinal(1) returns '1st'
 * Dutch: toOrdinal(1, language="Dutch") returns '1ste'
-* German: toOrdinal(1, language="German") returns '1te'
+* German: toOrdinal(1, language="German") returns '1.'
 * French: toOrdinal(1, language="French") returns '1re'
 * Spanish: toOrdinal(1, language="Spanish") returns '1.er'
 * Swedish: toOrdinal(1, language="Swedish") returns '1:a'
@@ -49,7 +49,7 @@ To install the development release of **toOrdinal** from [GitHub](https://github
 [1] "5th"
 
 > toOrdinal(5, language="German")
-[1] "5te"
+[1] "5."
 
 > toOrdinal(5, language="French")
 [1] "5e"

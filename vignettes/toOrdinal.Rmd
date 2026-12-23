@@ -33,7 +33,7 @@ French, German, Spanish, and Swedish. For example,
 
 * Dutch: toOrdinal(1, language="Dutch") returns '1ste'
 * English: toOrdinal(1) returns '1st'
-* German: toOrdinal(1, language="German") returns '1te'
+* German: toOrdinal(1, language="German") returns '1.'
 * French: toOrdinal(1, language="French") returns '1re'
 * Spanish: toOrdinal(1, language="Spanish") returns '1.er'
 * Swedish: toOrdinal(1, language="Swedish") returns '1:a'
