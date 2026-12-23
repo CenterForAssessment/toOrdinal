@@ -37,7 +37,7 @@ function(cardinal_number,
 				}
 			},
 				"FRENCH" = if (cardinal_number == 1) "re" else "e",
-				"GERMAN" = if (cardinal_number <= 19) "te" else "ste",
+			"GERMAN" = ".",
 			"GERMAN_ALT" = ".",
 			"SPANISH" = {
 				last <- strTail(as.character(cardinal_number), 1)
